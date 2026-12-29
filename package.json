@@ -1,6 +1,6 @@
 {
   "name": "magaliechetrit.com",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "description": "Portfolio for Magaliechetrit",
   "main": ".eleventy.js",
   "scripts": {
@@ -21,7 +21,7 @@
   "keywords": [],
   "author": {
     "name": "Magalie Chetrit",
-    "email": "email@magaliechetrit.com",
+    "email": "magaliechetrit@pm.me",
     "url": "https://magaliechetrit.com/"
   },
   "license": "MIT",
@@ -38,10 +38,9 @@
   },
   "dependencies": {
     "@11ty/eleventy-fetch": "^4.0.0",
-    "@11ty/eleventy-img": "^3.1.8",
+    "@11ty/eleventy-img": "^7.1.1",
     "common-tags": "^1.8.2",
-    "decap-cms-app": "^3.15.1",
     "fslightbox": "^3.6.1",
-    "sharp": "^0.32.6"
+    "sharp": "^0.35.6"
   }
 }
