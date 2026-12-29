@@ -1,7 +1,7 @@
 const { DateTime } = require("luxon");
 const childProcess = require('child_process');
 const htmlMinifier = require('html-minifier-terser');
-const Image = require('@11ty/eleventy-img');
+const Image = import ('@11ty/eleventy-img');
 const path = require('path');
 const sharp = require('sharp');
 
