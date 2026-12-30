@@ -5,7 +5,6 @@
 - [Eleventy.js](https://www.11ty.dev)
 - [Nunjucks](https://github.com/mozilla/nunjucks)
 - Hosted by Netlify
-- CMS: Decap CMS (added August 2026)
 
 ## About CSS Structure
 Style.css contains the main styles for the site or elements that are used in all pages. The rest of the styles are in the respective pages.
