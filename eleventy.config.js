@@ -26,18 +26,6 @@ module.exports = function (eleventyConfig) {
         });
     }
 
-    // Add a shortcode to get the latest git commit date
-    eleventyConfig.addShortcode('lastCommitDate', function () {
-        const lastUpdatedFromGit = childProcess.execSync(`git log -1 --format=%cd --date=short`).toString().trim();
-        const formattedDate = DateTime.fromISO(lastUpdatedFromGit).toLocaleString(DateTime.DATE_MED_WITH_WEEKDAY);
-        return formattedDate;
-    });
-    // Add a shortcode to get the latest git commit date
-    eleventyConfig.addShortcode('lastCommitHash', function () {
-        const lastCommitHash = childProcess.execSync(`git rev-parse --short HEAD`).toString().trim();
-        return lastCommitHash;
-    });
-
 
     eleventyConfig.setServerOptions({
         showVersion: true,
@@ -133,6 +121,7 @@ module.exports = function (eleventyConfig) {
     eleventyConfig.addAsyncShortcode('retroImage', async (src, alt, maxWidth = 400) => {
         const absoluteSrc = path.resolve(__dirname, src);
         const outputDir = path.resolve(__dirname, '_site/assets/img/retro');
+        const sharp = require('sharp');
         const fs = require('fs');
         if (!fs.existsSync(outputDir)) {
             fs.mkdirSync(outputDir, { recursive: true });
@@ -157,10 +146,6 @@ module.exports = function (eleventyConfig) {
         const meta = await sharp(outputPath).metadata();
         return `<img src="${urlPath}" width="${meta.width}" height="${meta.height}" alt="${alt}" loading="lazy" decoding="async" class="retro-img">`;
     });
-
-    // Adding Decap CMS to eleventy and netlify
-    eleventyConfig.addPassthroughCopy("admin");
-    eleventyConfig.addPassthroughCopy({"admin/config.yml": "admin/config.yml" });
 
     return {
         dir: {
