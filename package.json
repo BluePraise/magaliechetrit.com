@@ -2,7 +2,6 @@
   "name": "magaliechetrit.com",
   "version": "4.0.0",
   "description": "Portfolio for Magaliechetrit",
-  "main": ".eleventy.js",
   "scripts": {
     "start": "npx @11ty/eleventy --serve --quiet",
     "debug": "DEBUG=Eleventy* npx @11ty/eleventy",
@@ -12,7 +11,7 @@
     "build:dev": "npx @11ty/eleventy --quiet"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22"
   },
   "repository": {
     "type": "git",
