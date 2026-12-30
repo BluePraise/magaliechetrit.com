@@ -1,15 +1,11 @@
 ---
 layout: base-lite.njk
 title: "Magalie Chetrit — Web Developer in New Jersey"
-description: "Magalie Chetrit is a web developer based in New Jersey with 20+ years of experience in WordPress, WooCommerce, React, and modern front-end tools."
+description: "The website of Magalie Chetrit."
 ---
 
 <h1>Hi, I'm Magalie Chetrit</h1>
-<p>
-    <del>A web developer based in New Jersey with over 20 years of experience. I work with
-    WordPress, WooCommerce, React, and modern front-end tools.</del> <br>
-    I no longer am working as a freelance web developer. I don't take any client work.
-</p>
+<p>This website holds some notes, projects, experiments and a list of micro sites
 <p>
     <a href="mailto:website.widely158@simplelogin.com">magaliechetrit [at] proton.me</a>
     &nbsp;·&nbsp;
@@ -17,7 +13,7 @@ description: "Magalie Chetrit is a web developer based in New Jersey with 20+ ye
 </p>
 
 
-<section class="lite-section" aria-labelledby="now-title">
+<section class="section" aria-labelledby="now-title">
     <h2 id="now-title">What I'm Working On Now</h2>
     <p class="muted">Last updated: August 2026 · <a href="/now/">See full now page</a></p>
     <h3>Client Projects</h3>
@@ -34,9 +30,9 @@ description: "Magalie Chetrit is a web developer based in New Jersey with 20+ ye
     </ul>
 </section>
 
-<section class="lite-section" aria-labelledby="posts-title">
+<section class="section" aria-labelledby="posts-title">
     <h2 id="posts-title">Latest Blog Posts</h2>
-    <ul class="lite-post-list">
+    <ul class="post-list">
     {%- for post in collections.post | sortByDateCreated -%}
         <li>
             <a href="{{ post.url }}">{{ post.data.title }}</a>

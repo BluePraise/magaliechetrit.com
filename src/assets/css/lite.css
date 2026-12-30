@@ -9,8 +9,8 @@
 
 :root {
     --color-bg:           #fffdfe;
-    --color-text:         #14292a;
-    --color-link:         #b91462;
+    --color-text:         #0066ff;
+    --color-link:         #0066ff;
     --color-link-visited: #5b3590;
     --color-muted:        #595959;
     --color-border:       var(--color-text);
@@ -38,7 +38,7 @@ body {
 }
 
 /* ---- Skip link ---- */
-.lite-skip {
+.skip {
     position: absolute;
     left: -9999px;
     top: auto;
@@ -46,7 +46,7 @@ body {
     height: 1px;
     overflow: hidden;
 }
-.lite-skip:focus {
+.skip:focus {
     position: static;
     display: block;
     width: auto;
@@ -60,14 +60,14 @@ body {
 }
 
 /* ---- Wrapper ---- */
-.lite-wrap {
+.wrap {
     max-width: 800px;
     margin: 0 auto;
     padding: 0 1.25rem;
 }
 
 /* ---- Header ---- */
-.lite-header {
+.header {
     display: flex;
     align-items: baseline;
     flex-wrap: wrap;
@@ -77,7 +77,7 @@ body {
     margin-bottom: 1rem;
 }
 
-.lite-header .site-title {
+.header .site-title {
     font-size: 1.2rem;
     font-weight: 700;
     text-decoration: none;
@@ -85,7 +85,7 @@ body {
     white-space: nowrap;
 }
 
-.lite-nav ul {
+.nav ul {
     list-style: none;
     padding: 0;
     margin: 0;
@@ -94,13 +94,13 @@ body {
     gap: 0.25rem 1.25rem;
 }
 
-.lite-nav a {
+.nav a {
     color: var(--color-link);
     font-size: 0.9rem;
 }
 
 /* ---- Banner ---- */
-.lite-banner {
+.banner {
     background: var(--color-accent-bg);
     border: 1px solid var(--color-accent-border);
     border-radius: 4px;
@@ -110,7 +110,7 @@ body {
     color: var(--color-accent-text);
 }
 
-.lite-banner a {
+.banner a {
     color: var(--color-accent-text);
 }
 
@@ -150,40 +150,40 @@ li {
 }
 
 /* ---- Sections ---- */
-.lite-section {
+.section {
     border-top: 1px solid var(--color-border);
     padding-top: var(--space);
     margin-top: var(--space);
 }
 
 /* ---- Post list (home + blog page) ---- */
-.lite-post-list {
+.post-list {
     list-style: none;
     padding: 0;
     margin: 0.5rem 0 1rem;
 }
 
-.lite-post-list li {
+.post-list li {
     padding: 0.6rem 0;
     border-bottom: 1px solid var(--color-border);
 }
 
-.lite-post-list li:last-child {
+.post-list li:last-child {
     border-bottom: none;
 }
 
-.lite-post-list a {
+.post-list a {
     font-weight: 600;
 }
 
-.lite-post-list time {
+.post-list time {
     display: block;
     font-size: 0.8rem;
     color: var(--color-muted);
     margin-top: 0.15rem;
 }
 
-.lite-post-list .excerpt {
+.post-list .excerpt {
     font-size: 0.9rem;
     color: var(--color-muted);
     margin: 0.2rem 0 0;
@@ -191,18 +191,18 @@ li {
 }
 
 /* ---- Tech stack grid ---- */
-.lite-techstack {
+.techstack {
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem 2rem;
     margin-top: 0.5rem;
 }
 
-.lite-techstack > div {
+.techstack > div {
     flex: 1 1 160px;
 }
 
-.lite-techstack h3 {
+.techstack h3 {
     font-size: 0.9rem;
     text-transform: uppercase;
     letter-spacing: 0.04em;
@@ -211,18 +211,18 @@ li {
     margin-bottom: 0.4rem;
 }
 
-.lite-techstack ul {
+.techstack ul {
     padding-left: 1.2rem;
     margin: 0;
 }
 
-.lite-techstack li {
+.techstack li {
     font-size: 0.875rem;
     margin-bottom: 0.2rem;
 }
 
 /* ---- Footer ---- */
-.lite-footer {
+.footer {
     border-top: 2px solid var(--color-border);
     padding: var(--space) 0 calc(var(--space) * 1.5);
     margin-top: calc(var(--space) * 2);
@@ -230,11 +230,11 @@ li {
     color: var(--color-muted);
 }
 
-.lite-footer a {
+.footer a {
     color: var(--color-link);
 }
 
-.lite-footer p {
+.footer p {
     margin-bottom: 0.3rem;
     max-width: none;
 }
@@ -403,12 +403,12 @@ li {
 
 /* ---- Responsive ---- */
 @media (max-width: 520px) {
-    .lite-header {
+    .header {
         flex-direction: column;
         gap: 0.5rem;
     }
 
-    .lite-techstack {
+    .techstack {
         flex-direction: column;
     }
 

@@ -8,7 +8,7 @@ permalink: /blog/index.html
 <h1>Blog</h1>
 <p>Writing on web development, WordPress, JavaScript, and the tools I use.</p>
 
-<ul class="lite-post-list">
+<ul class="post-list">
 {%- for post in collections.post | sortByDateCreated -%}
     <li>
         <a href="{{ post.url }}">{{ post.data.title }}</a>

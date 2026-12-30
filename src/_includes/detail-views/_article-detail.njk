@@ -21,7 +21,7 @@ layout: 'base-lite.njk'
     </section>
 
     {% if series %}
-    <div class="series-navigation lite-section">
+    <div class="series-navigation section">
         <h2>More in the "{{ series }}" series</h2>
 
         {% set previousPost = collections.post | getPreviousInSeries(page) %}
